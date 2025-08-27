@@ -1,259 +1,278 @@
-<p align="center">
-        <img alt="logo" src="img/ava_final_design.gif" width=1000 />
-    <h1 align="center">📱 Ava 📱</h1>
-    <h3 align="center">Turning the Turing Test into a WhatsApp Agent</h3>
-</p>
+# 🔧 MetafyPlumb - AI Plumbing Assistant
 
 <p align="center">
-    <img alt="logo" src="img/whatsapp_logo.png" width=100 />
+    <img alt="logo" src="img/metafyplumb_logo.png" width=800 />
+    <h1 align="center">🔧 MetafyPlumb 🔧</h1>
+    <h3 align="center">Professional AI Plumbing Assistant with Multi-Modal Capabilities</h3>
 </p>
 
-## Table of Contents
+<div align="center">
 
-- [Table of Contents](#table-of-contents)
-- [Course Overview](#course-overview)
-- [Who is this course for?](#who-is-this-course-for)
-- [What you'll get out of this course](#what-youll-get-out-of-this-course)
-- [Getting started](#getting-started)
-- [Course syllabus](#course-syllabus)
-- [How much is this going to cost me?](#how-much-is-this-going-to-cost-me)
-- [The tech stack](#the-tech-stack)
-- [Contributors](#contributors)
-- [License](#license)
+[![Python 3.12](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-0.2.60+-green.svg)](https://langchain-ai.github.io/langgraph/)
+[![Chainlit](https://img.shields.io/badge/Chainlit-1.3.2+-orange.svg)](https://chainlit.ai/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-## Course Overview
+[🚀 Quick Start](#-quick-start) • [🏗️ Architecture](#️-architecture) • [🔧 Setup](#-setup) • [📖 Documentation](#-documentation)
 
-What happens when [two ML Engineers](#contributors) with a love for sci-fi movies team up? 🤔
-
-You get **Ava**, a Whatsapp agent that can engage with users in a "realistic" way, inspired by the great film [Ex Machina](https://www.imdb.com/es-es/title/tt0470752/). Ok, you won't find a fully sentient robot here, but you **will** have some pretty interesting Whatsapp conversations.
-
-By the end of this course, you'll have built your own Ava too, capable of:
-
-
-* Receiving and sending Whatsapp messages 📲
-* Understanding your voice 🗣️
-* Recognizing your images 🖼️
-* Sending voice notes back 🎤
-* Sharing updates about its "daily activities" 🚣
-* Sending you images of its current activities 🖼️
-
->You can think of it as a modern reinterpretation of the Turing Test 🤣
-
-Excited? Let's get started! 
-
-<div style="text-align: center;">
-    <video src="https://github.com/user-attachments/assets/6d1abefc-b4d8-4f66-9db6-a0e54b8df944" controls width="100%"></video>
 </div>
 
 ---
 
-<table style="border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td width="20%" style="border: none;">
-      <a href="https://theneuralmaze.substack.com/" aria-label="The Neural Maze">
-        <img src="https://avatars.githubusercontent.com/u/151655127?s=400&u=2fff53e8c195ac155e5c8ee65c6ba683a72e655f&v=4" alt="The Neural Maze Logo" width="150"/>
-      </a>
-    </td>
-    <td width="80%" style="border: none;">
-      <div>
-        <h2>📬 Stay Updated</h2>
-        <p><b><a href="https://theneuralmaze.substack.com/">Join The Neural Maze</a></b> and learn to build AI Systems that actually work, from principles to production. Every Wednesday, directly to your inbox. Don't miss out!</p>
-      </div>
-    </td>
-  </tr>
-</table>
+## 🚀 Overview
 
-<p align="center">
-  <a href="https://theneuralmaze.substack.com/">
-    <img src="https://img.shields.io/static/v1?label&logo=substack&message=Subscribe%20Now&style=for-the-badge&color=black&scale=2" alt="Subscribe Now" height="40">
-  </a>
-</p>
+**MetafyPlumb** is an advanced AI assistant specifically designed for the plumbing industry. It provides expert guidance on plumbing products, installation procedures, technical specifications, and troubleshooting through multiple communication channels including WhatsApp and web interfaces.
 
-<table style="border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td width="20%" style="border: none;">
-      <a href="https://www.youtube.com/@jesuscopado-en" aria-label="Jesus Copado YouTube Channel">
-        <img src="img/jesus_youtube_channel.png" alt="Jesus Copado YouTube Channel" width="150"/>
-      </a>
-    </td>
-    <td width="80%" style="border: none;">
-      <div>
-        <h2>🎥 Watch More Content</h2>
-        <p><b><a href="https://www.youtube.com/@jesuscopado-en">Join Jesús Copado on YouTube</a></b> to explore how to build real AI projects—from voice agents to creative tools. Weekly videos with code, demos, and ideas that push what's possible with AI. Don't miss the next drop!</p>
-      </div>
-    </td>
-  </tr>
-</table>
+Built with modern AI technologies like LangGraph, LangChain, and Qdrant, this project demonstrates building production-ready AI agents with multiple capabilities including text, voice, image processing, and intelligent document retrieval.
 
-<p align="center">
-  <a href="https://www.youtube.com/@jesuscopado-en">
-    <img src="https://img.shields.io/static/v1?label&logo=youtube&message=Subscribe%20Now&style=for-the-badge&color=FF0000&scale=2" alt="Subscribe Now" height="40">
-  </a>
-</p>
+## ✨ Key Features
 
----
+- **🤖 Multi-Modal AI**: Text, voice, and image processing capabilities
+- **📚 Advanced RAG System**: Two-level document retrieval for product information and technical specs
+- **💬 WhatsApp Integration**: Direct communication through WhatsApp Business API
+- **🌐 Web Interface**: Chainlit-based web interface with streaming responses
+- **🧠 Memory Management**: Long-term and short-term memory for contextual conversations
+- **📄 Document Intelligence**: PDF processing and intelligent document analysis
+- **🔍 Product Knowledge**: Comprehensive database of plumbing products and specifications
+- **🎯 Technical Expertise**: Specialized knowledge in plumbing systems and installations
 
-## Who is this course for?
+## 🏗️ Architecture
 
-This course is for Software Engineers, ML Engineers, and AI Engineers who want to level up by building complex end-to-end apps. It's not just a basic "Hello World" tutorial—it's a deep dive into making a production-ready WhatsApp agent.
+MetafyPlumb is built using modern AI technologies:
 
-## What you'll get out of this course
+- **LangGraph**: Core workflow engine for complex conversation flows
+- **LangChain**: Framework for building AI applications
+- **Qdrant**: Vector database for document storage and retrieval
+- **Groq/OpenAI**: LLM providers for natural language processing
+- **ElevenLabs**: Text-to-speech capabilities
+- **Together AI**: Image generation and analysis
+- **FastAPI**: Backend API for WhatsApp integration
 
-* Build a fully working WhatsApp agent you can chat with on your phone
-* Get a solid understanding of how to build LangGraph workflows
-* Set up a long-term memory system using Qdrant as a Vector Database
-* Use Groq models to power AI Agent responses
-* Implement STT systems using Whisper
-* Implement TTS systems using ElevenLabs
-* Generate high-quality images using diffusion models, like FLUX models
-* Process images using VLM models, like llama-3.2-vision
-* Create chat interfaces using Chainlit
-* Deploy agentic applications to Cloud Run
-* Connect agentic applications to the WhatsApp API
+## 🚀 Quick Start
 
-## Getting started
+### Prerequisites
 
-Before you begin the course, there are a few things you need to do. 
+- **Python 3.12+** (required)
+- **Docker & Docker Compose** (for full deployment)
+- **API Keys** for AI services (see [Configuration](#-configuration))
 
-I'm referring to the virtual environment creation, dependencies installation, `.env` file creation, etc. I know, it's very boring, but it's a necessary evil! 😅
+### 🐳 Quick Start with Docker (Recommended)
 
-All of this is detailed in the following doc: [GETTING STARTED.md](docs/GETTING_STARTED.md).
+```bash
+# 1. Clone the repository
+git clone <your-repository-url>
+cd metafyplumb-ai-assistant
 
-> Make sure you follow the instructions in the doc, as it's crucial for the course to work.
+# 2. Copy environment template
+cp env_template.txt .env
 
-## Course syllabus
+# 3. Edit .env with your API keys (see Configuration section)
 
-| Lesson Number | Written Lesson | Video Lesson | Description |
-|---------------|----------------|--------------|-------------|
-| <div align="center">1</div> | [Project overview](https://theneuralmaze.substack.com/p/meet-ava-the-whatsapp-agent) | <a href="https://youtu.be/u5y06cFK2WA?si=RCx__sJNtr2DYf0U"><img src="img/video_thumbnails/thumbnail_1_play.png" alt="Thumbnail 1" width="400"></a> | Understand the project architecture and the tech stack. |
-| <div align="center">2</div> | [Dissecting Ava's brain](https://theneuralmaze.substack.com/p/dissecting-avas-brain) | <a href="https://youtu.be/nTsLL3htkCU?si=aSmSkpL-U3rzw9Za"><img src="img/video_thumbnails/thumbnail_2_play.png" alt="Thumbnail 2" width="400"></a> | Learn the basics of LangGraph and implement complex workflows using this framework. |
-| <div align="center">3</div> | [Unlocking Ava's memories](https://theneuralmaze.substack.com/p/can-agents-get-nostalgic-about-the) | <a href="https://youtu.be/oTHqYEpdFXg?si=MXEvjUJ8Xbc6h9l2"><img src="img/video_thumbnails/thumbnail_3_play.png" alt="Thumbnail 3" width="400"></a> | Build a short-term memory system for graph state persistence and chat history. Also, implement a long-term memory system using Qdrant. |
-| <div align="center">4</div> | [Giving Ava a Voice](https://theneuralmaze.substack.com/p/the-ultimate-ai-voice-pipeline) | <a href="https://youtu.be/RNmwvMjtIt0"><img src="img/video_thumbnails/thumbnail_4_play.png" alt="Thumbnail 4" width="400"></a> | Build a STT and a TTS pipeline to make Ava process input and output audio. |
-| <div align="center">5</div> | [Ava learns to see](https://theneuralmaze.substack.com/p/reading-images-drawing-dreams-vlms) | <a href="https://youtu.be/LS7k-XFBbeo"><img src="img/video_thumbnails/thumbnail_5_play.png" alt="Thumbnail 5" width="400"></a> | Understand how to process images using VLM models. Implement an image generation pipeline using FLUX models. |
-| <div align="center">6</div> | [Ava installs Whatsapp](https://theneuralmaze.substack.com/p/connecting-an-ai-agent-to-whatsapp) | <a href="https://youtu.be/dFsI4lnUkKo"><img src="img/video_thumbnails/thumbnail_6_play.png" alt="Thumbnail 6" width="400"></a> | Connect Ava to WhatsApp. Learn how to deploy a LangGraph application to Google Cloud Run. |
+# 4. Run with Docker Compose
+make metafyplumb-run
 
-And if you're feeling extra brave, there's also a 2+ hour video course where we walk through all the project details and the code, step by step.
+# 5. Access the application
+# Chainlit Web Interface: http://localhost:8000
+# Qdrant Dashboard: http://localhost:6333/dashboard
+# FastAPI Docs: http://localhost:8080/docs
+```
 
-<p align="center">
-    <a href="https://youtu.be/NQlYB_OMtjQ?si=OacTft8tyQzO6pwh"><img src="img/video_thumbnails/ava_full_course.png" alt="Ava Full Course" width="500"></a>
-</p>
+### 🐍 Local Development Setup
 
----
+```bash
+# 1. Clone the repository
+git clone <your-repository-url>
+cd metafyplumb-ai-assistant
 
-## How much is this going to cost me?
+# 2. Install uv (Python package manager)
+# Windows: pip install uv
+# macOS/Linux: curl -LsSf https://astral.sh/uv/install.sh | sh
 
-The awesome thing about this project is **you can run it on your own computer for free!**
+# 3. Create virtual environment and install dependencies
+uv venv .venv
+uv pip install -e .
 
-The **free tiers** from Groq, ElevenLabs, Qdrant Cloud, and Together AI are more than enough to get you going.
+# 4. Copy environment template
+cp env_template.txt .env
 
-If you want to try it out on Google Cloud Run, you can get a free account and get $300 in free credits. Even if you've already used up your free credits, Cloud Run is super cheap - so it will take just a buck or two for your experiments.
+# 5. Edit .env with your API keys
 
----
+# 6. Run the Chainlit app
+chainlit run src/ai_companion/interfaces/chainlit/app.py --port 8000
+```
 
-## The tech stack
+## 🔧 Configuration
 
-<table>
-  <tr>
-    <th>Technology</th>
-    <th>Description</th>
-  </tr>
-  <tr>
-    <td><img src="img/groq_logo.png" width="100" alt="Groq Logo"/></td>
-    <td>Powering the project with Llama 3.3, Llama 3.2 Vision, and Whisper. Groq models are awesome (and fast!!)</td>
-  </tr>
-  <tr>
-    <td><img src="img/qdrant_logo.png" width="100" alt="Qdrant Logo"/></td>
-    <td>Serving as the long-term database, enabling our agent to recall details you shared months ago.</td>
-  </tr>
-  <tr>
-    <td><img src="img/cloud_run_logo.png" width="100" alt="Cloud Run Logo"/></td>
-    <td>Deploying your containers easily to Google Cloud Platform</td>
-  </tr>
-  <tr>
-    <td><img src="img/langgraph_logo.png" width="100" alt="LangGraph Logo"/></td>
-    <td>Learn how to build production-ready LangGraph workflows</td>
-  </tr>
-  <tr>
-    <td><img src="img/elevenlabs_logo.png" width="100" alt="ElevenLabs Logo"/></td>
-    <td>Amazing TTS models</td>
-  </tr>
-  <tr>
-    <td><img src="img/together_logo.png" width="100" alt="Together AI Logo"/></td>
-    <td>Behind Ava's image generation process</td>
-  </tr>
-</table>
+### Environment Variables
 
+Create a `.env` file based on `env_template.txt` with your API keys:
 
-## Contributors
+```bash
+# AI Model Providers
+CHAT_MODEL_PROVIDER=groq  # or openai
+GROQ_API_KEY=your_groq_key_here
+OPENAI_API_KEY=your_openai_key_here
 
-<table>
-  <tr>
-    <td align="center"><img src="https://github.com/MichaelisTrofficus.png" width="100" style="border-radius:50%;"/></td>
-    <td>
-      <strong>Miguel Otero Pedrido | Senior ML / AI Engineer </strong><br />
-      <i>Founder of The Neural Maze. Rick and Morty fan.</i><br /><br />
-      <a href="https://www.linkedin.com/in/migueloteropedrido/">LinkedIn</a><br />
-      <a href="https://www.youtube.com/@TheNeuralMaze">YouTube</a><br />
-      <a href="https://theneuralmaze.substack.com/">The Neural Maze Newsletter</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://github.com/jesuscopado.png" width="100" style="border-radius:50%;"/></td>
-    <td>
-      <strong>Jesús Copado | Senior ML / AI Engineer </strong><br />
-      <i>Equal parts cinema fan and AI enthusiast.</i><br /><br />
-      <a href="https://www.youtube.com/@jesuscopado-en">YouTube</a><br />
-      <a href="https://www.linkedin.com/in/copadojesus/">LinkedIn</a><br />
-    </td>
-  </tr>
-</table>
+# Voice and Image Services
+ELEVENLABS_API_KEY=your_elevenlabs_key_here
+ELEVENLABS_VOICE_ID=your_elevenlabs_voice_id_here
+TOGETHER_API_KEY=your_together_key_here
 
-## License
+# Vector Database (Qdrant)
+QDRANT_API_KEY=your_qdrant_key_here
+QDRANT_URL=your_qdrant_url_here
+QDRANT_PORT=6333
+QDRANT_HOST=your_qdrant_host_here
+
+# WhatsApp Integration (optional for basic usage)
+WHATSAPP_TOKEN=your_whatsapp_token_here
+WHATSAPP_PHONE_NUMBER_ID=your_phone_number_id_here
+```
+
+### Getting API Keys
+
+1. **Groq**: [Console](https://console.groq.com/) → API Keys
+2. **OpenAI**: [Platform](https://platform.openai.com/) → API Keys
+3. **ElevenLabs**: [Dashboard](https://elevenlabs.io/) → Profile → API Key
+4. **Together AI**: [Console](https://www.together.ai/) → Settings → API Keys
+5. **Qdrant**: [Cloud](https://login.cloud.qdrant.io/) → Create Cluster → API Key
+
+## 📖 Documentation
+
+- [🚀 Getting Started Guide](docs/GETTING_STARTED.md) - Detailed setup instructions
+- [🏗️ Project Architecture](project_architecture_diagram.md) - System design overview
+- [🔗 Component Interaction](component_interaction_diagram.md) - How components work together
+- [☁️ GCP Setup](docs/gcp_setup.md) - Cloud deployment instructions
+- [🐛 Python Path Issues](docs/PYTHON_PATH_ISSUE.md) - Troubleshooting common issues
+
+## 🏃‍♂️ Running the Application
+
+### Available Commands
+
+```bash
+# Docker Commands
+make metafyplumb-build    # Build Docker images
+make metafyplumb-run      # Start all services
+make metafyplumb-stop     # Stop all services
+make metafyplumb-delete   # Remove all containers and data
+
+# Development Commands
+make format-fix           # Auto-format code
+make lint-fix            # Fix linting issues
+make format-check        # Check code formatting
+make lint-check          # Check code quality
+```
+
+### Service Endpoints
+
+| Service | URL | Description |
+|---------|-----|-------------|
+| **Chainlit Web App** | http://localhost:8000 | Main AI assistant interface |
+| **Qdrant Dashboard** | http://localhost:6333/dashboard | Vector database management |
+| **FastAPI Docs** | http://localhost:8080/docs | WhatsApp API documentation |
+
+## 🏢 Use Cases
+
+MetafyPlumb is designed for:
+
+- **Plumbing Contractors**: Quick access to product specifications and installation guides
+- **Technical Support**: Automated assistance for common plumbing issues
+- **Sales Teams**: Product recommendations and technical information
+- **Training**: Educational tool for plumbing apprentices and technicians
+- **Customer Service**: 24/7 support for plumbing-related inquiries
+
+## 🧪 Testing
+
+```bash
+# Test product retrieval
+python test_product_retrieval.py
+
+# Test LangSmith integration
+python test_langsmith.py
+
+# Test simple functionality
+python simple_langsmith_test.py
+```
+
+## 🚀 Deployment
+
+### Local Development
+```bash
+# Start with Docker Compose
+docker-compose up -d
+
+# Or run individual services
+docker-compose up qdrant -d
+chainlit run src/ai_companion/interfaces/chainlit/app.py --port 8000
+```
+
+### Cloud Deployment
+```bash
+# Google Cloud Run
+gcloud run deploy metafyplumb --source .
+
+# Or use the provided cloudbuild.yaml
+gcloud builds submit --config cloudbuild.yaml
+```
+
+## 🤝 Contributing
+
+We welcome contributions! Please see our contributing guidelines:
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+### Development Setup
+```bash
+# Install pre-commit hooks
+pre-commit install
+
+# Run tests
+make lint-check
+make format-check
+```
+
+## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
+## 🆘 Support & Troubleshooting
+
+### Common Issues
+
+1. **Python Path Issues**: See [PYTHON_PATH_ISSUE.md](docs/PYTHON_PATH_ISSUE.md)
+2. **API Key Errors**: Ensure all required API keys are set in `.env`
+3. **Docker Issues**: Check Docker and Docker Compose are running
+4. **Port Conflicts**: Ensure ports 8000, 6333, and 8080 are available
+
+### Getting Help
+
+- 📖 Check the [Documentation](docs/) first
+- 🐛 Create an issue in this repository
+- 💬 Review [Common Issues](docs/PYTHON_PATH_ISSUE.md)
+- 🔍 Check the [Project Understanding](PROJECT_UNDERSTANDING.md)
+
+## 🎯 Project Status
+
+- ✅ **Core AI Workflow**: Complete
+- ✅ **RAG System**: Complete with two-level retrieval
+- ✅ **Multi-modal Support**: Text, Voice, Image
+- ✅ **Memory Management**: Short-term and long-term
+- ✅ **WhatsApp Integration**: Complete
+- ✅ **Web Interface**: Complete
+- ✅ **Documentation**: Complete
+- 🔄 **Testing**: In progress
+- 🔄 **Production Deployment**: In progress
+
 ---
 
-<table style="border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td width="20%" style="border: none;">
-      <a href="https://theneuralmaze.substack.com/" aria-label="The Neural Maze">
-        <img src="https://avatars.githubusercontent.com/u/151655127?s=400&u=2fff53e8c195ac155e5c8ee65c6ba683a72e655f&v=4" alt="The Neural Maze Logo" width="150"/>
-      </a>
-    </td>
-    <td width="80%" style="border: none;">
-      <div>
-        <h2>📬 Stay Updated</h2>
-        <p><b><a href="https://theneuralmaze.substack.com/">Join The Neural Maze</a></b> and learn to build AI Systems that actually work, from principles to production. Every Wednesday, directly to your inbox. Don't miss out!</p>
-      </div>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-<p align="center">
-  <a href="https://theneuralmaze.substack.com/">
-    <img src="https://img.shields.io/static/v1?label&logo=substack&message=Subscribe%20Now&style=for-the-badge&color=black&scale=2" alt="Subscribe Now" height="40">
-  </a>
-</p>
+**Built with ❤️ for the plumbing industry**
 
-<table style="border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td width="20%" style="border: none;">
-      <a href="https://www.youtube.com/@jesuscopado-en" aria-label="Jesus Copado YouTube Channel">
-        <img src="img/jesus_youtube_channel.png" alt="Jesus Copado YouTube Channel" width="150"/>
-      </a>
-    </td>
-    <td width="80%" style="border: none;">
-      <div>
-        <h2>🎥 Watch More Content</h2>
-        <p><b><a href="https://www.youtube.com/@jesuscopado-en">Join Jesús Copado on YouTube</a></b> to explore how to build real AI projects—from voice agents to creative tools. Weekly videos with code, demos, and ideas that push what's possible with AI. Don't miss the next drop!</p>
-      </div>
-    </td>
-  </tr>
-</table>
+[🏠 Home](#-metafyplumb---ai-plumbing-assistant) • [🚀 Quick Start](#-quick-start) • [📖 Documentation](#-documentation) • [🤝 Contributing](#-contributing)
 
-<p align="center">
-  <a href="https://www.youtube.com/@jesuscopado-en">
-    <img src="https://img.shields.io/static/v1?label&logo=youtube&message=Subscribe%20Now&style=for-the-badge&color=FF0000&scale=2" alt="Subscribe Now" height="40">
-  </a>
-</p>
+</div>

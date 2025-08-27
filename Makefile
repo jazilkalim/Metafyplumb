@@ -6,16 +6,16 @@ include .env
 
 CHECK_DIRS := .
 
-ava-build:
+metafyplumb-build:
 	docker compose build
 
-ava-run:
+metafyplumb-run:
 	docker compose up --build -d
 
-ava-stop:
+metafyplumb-stop:
 	docker compose stop
 
-ava-delete:
+metafyplumb-delete:
 	@if [ -d "long_term_memory" ]; then rm -rf long_term_memory; fi
 	@if [ -d "short_term_memory" ]; then rm -rf short_term_memory; fi
 	@if [ -d "generated_images" ]; then rm -rf generated_images; fi

@@ -8,6 +8,7 @@ from ai_companion.settings import settings
 from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, PointStruct, VectorParams
 from sentence_transformers import SentenceTransformer
+from openai import OpenAI
 
 
 @dataclass
@@ -32,7 +33,8 @@ class VectorStore:
     """A class to handle vector storage operations using Qdrant."""
 
     REQUIRED_ENV_VARS = ["QDRANT_URL", "QDRANT_API_KEY"]
-    EMBEDDING_MODEL = "all-MiniLM-L6-v2"
+    EMBEDDING_MODEL = "all-MiniLM-L6-v2"  # Keep for chunk embedding only
+    OPENAI_EMBEDDING_MODEL = "text-embedding-3-large"
     COLLECTION_NAME = "long_term_memory"
     SIMILARITY_THRESHOLD = 0.9  # Threshold for considering memories as similar
 
@@ -47,9 +49,10 @@ class VectorStore:
     def __init__(self) -> None:
         if not self._initialized:
             self._validate_env_vars()
-            self.model = SentenceTransformer(self.EMBEDDING_MODEL)
+            self.model = SentenceTransformer(self.EMBEDDING_MODEL)  # Only for chunk embedding
             self.client = QdrantClient(url=settings.QDRANT_URL, api_key=settings.QDRANT_API_KEY)
             self._initialized = True
+            self.openai_client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
 
     def _validate_env_vars(self) -> None:
         """Validate that all required environment variables are set."""
@@ -117,6 +120,14 @@ class VectorStore:
             points=[point],
         )
 
+    def get_query_embedding(self, query: str) -> list:
+        """Get OpenAI embedding for a query string."""
+        response = self.openai_client.embeddings.create(
+            input=query,
+            model=self.OPENAI_EMBEDDING_MODEL
+        )
+        return response.data[0].embedding
+
     def search_memories(self, query: str, k: int = 5) -> List[Memory]:
         """Search for similar memories in the vector store.
 
@@ -129,11 +140,10 @@ class VectorStore:
         """
         if not self._collection_exists():
             return []
-
-        query_embedding = self.model.encode(query)
+        query_embedding = self.get_query_embedding(query)
         results = self.client.search(
             collection_name=self.COLLECTION_NAME,
-            query_vector=query_embedding.tolist(),
+            query_vector=query_embedding,
             limit=k,
         )
 

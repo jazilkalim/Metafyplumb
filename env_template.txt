@@ -1,0 +1,43 @@
+# LangSmith Configuration
+LANGSMITH_API_KEY=your_langsmith_api_key_here
+LANGSMITH_PROJECT=metafyplumb-agent
+LANGSMITH_TRACING_V2=true
+LANGSMITH_ENDPOINT=https://api.smith.langchain.com
+
+# AI Model API Keys
+GROQ_API_KEY=your_groq_api_key_here
+OPENAI_API_KEY=your_openai_api_key_here
+ELEVENLABS_API_KEY=your_elevenlabs_api_key_here
+ELEVENLABS_VOICE_ID=your_elevenlabs_voice_id_here
+TOGETHER_API_KEY=your_together_api_key_here
+
+# Vector Database Configuration
+QDRANT_API_KEY=your_qdrant_api_key_here
+QDRANT_URL=your_qdrant_url_here
+QDRANT_PORT=6333
+QDRANT_HOST=your_qdrant_host_here
+
+# Model Provider Configuration
+CHAT_MODEL_PROVIDER=groq
+OPENAI_MODEL_NAME=gpt-4o-mini
+
+# Model Names
+TEXT_MODEL_NAME=llama-3.3-70b-versatile
+SMALL_TEXT_MODEL_NAME=gemma2-9b-it
+STT_MODEL_NAME=whisper-large-v3-turbo
+TTS_MODEL_NAME=eleven_flash_v2_5
+TTI_MODEL_NAME=black-forest-labs/FLUX.1-schnell-Free
+ITT_MODEL_NAME=llama-3.2-90b-vision-preview
+
+# Memory and Processing Settings
+MEMORY_TOP_K=3
+ROUTER_MESSAGES_TO_ANALYZE=3
+TOTAL_MESSAGES_SUMMARY_TRIGGER=20
+TOTAL_MESSAGES_AFTER_SUMMARY=5
+SHORT_TERM_MEMORY_DB_PATH=short_term_memory/memory.db
+
+# Document Processing Settings
+DOCUMENT_CHUNK_SIZE=1000
+DOCUMENT_CHUNK_OVERLAP=200
+DOCUMENT_TOP_K=5
+DOCUMENT_MIN_RELEVANCE_SCORE=0.3 

@@ -3,8 +3,8 @@
 First thing first, clone the repository.
 
 ```
-git clone https://github.com/neural-maze/ava-whatsapp-agent-course.git
-cd ava-whatsapp-agent-course
+git clone <your-repository-url>
+cd metafyplumb-ai-assistant
 ```
 
 # 2. Install uv
@@ -109,10 +109,10 @@ Copy both values and paste them into your own `.env` file.
 
 Once you have everything set up, it's time to run the project locally. This is the best way to check that everything is working before starting the course.
 
-To run the project locally, we have created a [Makefile](../Makefile). Use the command `ava-run` to start the project.
+To run the project locally, we have created a [Makefile](../Makefile). Use the command `metafyplumb-run` to start the project.
 
 ```bash
-make ava-run
+make metafyplumb-run
 ```
 
 This command will start a Docker Compose application with three services:
@@ -122,12 +122,12 @@ This command will start a Docker Compose application with three services:
 * A FastAPI application (http://localhost:8080/docs)
 
 The FastAPI application is necessary for the WhatsApp integration, but that's something we will cover in Lesson 6. So, for now,
-you can ignore it. Simply click the link to the Chainlit interface to start interacting with Ava.
+you can ignore it. Simply click the link to the Chainlit interface to start interacting with MetafyPlumb.
 
 You should see something like this:
 
-![Ava Chainlit](img/ava_chainlit.png)
+![MetafyPlumb Chainlit](img/metafyplumb_chainlit.png)
 
 Now that we have verified that everything is working, it's time to move on to the [Course Syllabus](../README.md) and start the first lesson!
 
-> If you want to clean up the docker compose application and all the related local folders, you can run `make ava-delete`. For more info, check the [Makefile](../Makefile).
+> If you want to clean up the docker compose application and all the related local folders, you can run `make metafyplumb-delete`. For more info, check the [Makefile](../Makefile).

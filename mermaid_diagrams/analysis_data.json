@@ -1,0 +1,259 @@
+{
+  "nodes": {
+    "context_injection_node": {
+      "name": "context_injection_node",
+      "description": "",
+      "async": false,
+      "parameters": [
+        "state"
+      ]
+    },
+    "memory_injection_node": {
+      "name": "memory_injection_node",
+      "description": "Retrieve and inject relevant memories into the character card.",
+      "async": false,
+      "parameters": [
+        "state"
+      ]
+    },
+    "document_processing_node": {
+      "name": "document_processing_node",
+      "description": "Node that processes any new PDF documents in the documents/pdfs folder",
+      "async": false,
+      "parameters": [
+        "state"
+      ]
+    },
+    "first_level_retriever_node": {
+      "name": "first_level_retriever_node",
+      "description": "Node that retrieves relevant documents from first-level vector DB (products_knowledge collection)",
+      "async": false,
+      "parameters": [
+        "state"
+      ]
+    },
+    "reset_node": {
+      "name": "reset_node",
+      "description": "\n    Reset the graph state to initial values.\n    \n    This node clears all conversation history and resets the state\n    to allow for a fresh conversation start.\n    ",
+      "async": false,
+      "parameters": [
+        "state"
+      ]
+    }
+  },
+  "edges": {
+    "should_summarize_conversation": {
+      "name": "should_summarize_conversation",
+      "description": "",
+      "return_type": "Literal['summarize_conversation_node', '__end__']"
+    },
+    "select_workflow": {
+      "name": "select_workflow",
+      "description": "",
+      "return_type": "Literal['conversation_node', 'image_node', 'audio_node']"
+    }
+  },
+  "graph_structure": {
+    "graph.py": {
+      "nodes": [
+        [
+          "memory_extraction_node",
+          "memory_extraction_node"
+        ],
+        [
+          "router_node",
+          "router_node"
+        ],
+        [
+          "context_injection_node",
+          "context_injection_node"
+        ],
+        [
+          "memory_injection_node",
+          "memory_injection_node"
+        ],
+        [
+          "conversation_node",
+          "conversation_node"
+        ],
+        [
+          "image_node",
+          "image_node"
+        ],
+        [
+          "audio_node",
+          "audio_node"
+        ],
+        [
+          "summarize_conversation_node",
+          "summarize_conversation_node"
+        ]
+      ],
+      "edges": [
+        [
+          "memory_extraction_node",
+          "router_node"
+        ],
+        [
+          "router_node",
+          "context_injection_node"
+        ],
+        [
+          "context_injection_node",
+          "memory_injection_node"
+        ]
+      ],
+      "conditional_edges": [
+        [
+          "memory_injection_node",
+          "select_workflow"
+        ],
+        [
+          "conversation_node",
+          "should_summarize_conversation"
+        ],
+        [
+          "image_node",
+          "should_summarize_conversation"
+        ],
+        [
+          "audio_node",
+          "should_summarize_conversation"
+        ]
+      ]
+    },
+    "enhanced_graph.py": {
+      "nodes": [
+        [
+          "memory_extraction_node",
+          "memory_extraction_node"
+        ],
+        [
+          "router_node",
+          "router_node"
+        ],
+        [
+          "context_injection_node",
+          "context_injection_node"
+        ],
+        [
+          "memory_injection_node",
+          "memory_injection_node"
+        ],
+        [
+          "conversation_node",
+          "conversation_node"
+        ],
+        [
+          "image_node",
+          "image_node"
+        ],
+        [
+          "audio_node",
+          "audio_node"
+        ],
+        [
+          "summarize_conversation_node",
+          "summarize_conversation_node"
+        ],
+        [
+          "rag_routing_decision_node",
+          "rag_routing_decision_node"
+        ],
+        [
+          "rag_level_decider_node",
+          "rag_level_decider_node"
+        ],
+        [
+          "first_level_retriever_node",
+          "first_level_retriever_node"
+        ],
+        [
+          "second_level_retriever_node",
+          "second_level_retriever_node"
+        ],
+        [
+          "rag_enhanced_response_node",
+          "rag_enhanced_response_node"
+        ]
+      ],
+      "edges": [
+        [
+          "memory_extraction_node",
+          "router_node"
+        ],
+        [
+          "router_node",
+          "context_injection_node"
+        ],
+        [
+          "context_injection_node",
+          "memory_injection_node"
+        ],
+        [
+          "memory_injection_node",
+          "rag_routing_decision_node"
+        ]
+      ],
+      "conditional_edges": [
+        [
+          "conversation_node",
+          "should_summarize_conversation"
+        ],
+        [
+          "image_node",
+          "should_summarize_conversation"
+        ],
+        [
+          "audio_node",
+          "should_summarize_conversation"
+        ],
+        [
+          "rag_enhanced_response_node",
+          "should_summarize_conversation"
+        ]
+      ]
+    }
+  },
+  "state_fields": [
+    "document_retrieval_success",
+    "retrieved_documents",
+    "use_rag",
+    "second_level_extraction_confidence",
+    "second_level_document_context",
+    "used_documents",
+    "second_level_document_citations",
+    "summary",
+    "documents_processed",
+    "product_search_context",
+    "fallback_reason",
+    "image_path",
+    "second_level_fallback_reason",
+    "audio_buffer",
+    "document_citations",
+    "second_level_retrieved_documents",
+    "confirmation_message",
+    "rag_level",
+    "second_level_product_key",
+    "rephrase_count",
+    "memory_context",
+    "apply_activity",
+    "proceed_to_generate",
+    "current_activity",
+    "workflow",
+    "pending_product_confirmation",
+    "rephrased_question",
+    "document_context",
+    "second_level_document_search_score",
+    "second_level_collection_used",
+    "documents",
+    "second_level_product_name",
+    "on_topic",
+    "chunks_created",
+    "identified_product",
+    "collection_used",
+    "question",
+    "second_level_product_id",
+    "document_search_score"
+  ]
+}
